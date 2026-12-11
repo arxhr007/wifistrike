@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "WiFiStrike: a reproducible research instrument for studying IEEE 802.11 deauthentication and Protected Management Frames (PMF/802.11w)"
+message: "If you use this software in academic or course work, please cite it using these metadata."
+type: software
+authors:
+  - alias: arxhr007
+    given-names: Aaron
+repository-code: "https://github.com/arxhr007/wifistrike"
+url: "https://github.com/arxhr007/wifistrike"
+abstract: >-
+  WiFiStrike is a dependency-light, pure-Python research instrument for
+  studying the IEEE 802.11 deauthentication/disassociation mechanism and the
+  protection provided by 802.11w (Protected Management Frames, PMF). It builds
+  and transmits standard 802.11 management frames with Scapy so that
+  researchers, students, and network defenders can observe, in a controlled
+  lab, why unprotected management frames are forgeable, how a
+  deauthentication-based denial of service behaves at the frame level, and
+  whether a given access point and its clients enforce PMF. It is published for
+  education, authorized security assessment, and defensive research only.
+keywords:
+  - IEEE 802.11
+  - Wi-Fi security
+  - deauthentication
+  - Protected Management Frames
+  - 802.11w
+  - WPA3
+  - Scapy
+  - network security education
+  - defensive security research
+license: MIT

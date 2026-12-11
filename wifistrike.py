@@ -1,4 +1,16 @@
 #!/usr/bin/python3
+"""WiFiStrike — a research instrument for studying IEEE 802.11
+deauthentication and Protected Management Frames (PMF/802.11w).
+
+It builds and transmits standard 802.11 management frames with Scapy so that
+the forgeability of unprotected management frames, the behaviour of a
+deauthentication-based denial of service, and the effectiveness of 802.11w can
+be observed and measured in a controlled lab.
+
+For education, authorized security assessment, and defensive research only.
+Transmitting these frames at a network you do not own or lack explicit written
+authorization to test is illegal in most jurisdictions. See SECURITY.md.
+"""
 import subprocess
 import psutil
 import os
@@ -19,7 +31,8 @@ banner = f"""{w}
  _\\ \\  / / / , _// // ,< / _/  
 /___/ /_/ /_/|_/___/_/|_/___/  
 
-{g}Wi-Fi Deauth Script by {r}ARXHR007{w}
+{g}802.11 Deauthentication & PMF Research Tool · by {r}ARXHR007{w}
+{y}Authorized / lab use only — see SECURITY.md{w}
 """
 
 access_points = {}
@@ -269,7 +282,11 @@ def main():
     os.system("clear")
     print(banner)
     global gateway_mac
-    parser = argparse.ArgumentParser(description="Wi-Fi deauth script")
+    parser = argparse.ArgumentParser(
+        description="Research tool for studying IEEE 802.11 deauthentication "
+                    "and Protected Management Frames (PMF/802.11w). For "
+                    "authorized testing and controlled-lab use only; see "
+                    "SECURITY.md.")
     parser.add_argument("--man", type=str, help="Set interface to managed mode")
     parser.add_argument("--mon", type=str, help="Set interface to monitor mode")
     parser.add_argument("-i", "--interface", type=str, help="Set interface to use")
